@@ -19,7 +19,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://climbuniqueltd.com"), // TODO: replace with your real domain once live
+  metadataBase: new URL("https://climbunique.com"), // TODO: replace with your real domain once live
   title: "Climb Unique Global Limited | Logistics & Freight Forwarding Nigeria",
   description:
     "Nigeria's trusted customs clearing, freight forwarding, and haulage company. Port-to-door logistics solutions for multinationals and leading companies. RC No: 7373467.",
